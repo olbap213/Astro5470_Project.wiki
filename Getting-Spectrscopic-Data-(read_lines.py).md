@@ -15,8 +15,8 @@ Get the spectroscopic data for a specific molecule from JPL database\
 &emsp; * *min_freq* (float)[GHz]: the minimum rest frequency wanted\
 &emsp; * *max_freq* (float)[GHz]: the maximum rest frequency wanted\
 &emsp; **Returns:**\
-&emsp; * *spec_data* (astropy data table): table will consist columns for the rest frequency (MHz), energy of the upper energy state (K), degeneracy of\
-&emsp; the upper state, and the einstein A coefficient (1/s)
+&emsp; * *spec_data* (astropy data table): table will consist columns for the rest frequency (MHz), energy of the upper energy state\
+&emsp; (K), degeneracy of the upper state, and the einstein A coefficient (1/s)
 
 ### read_CDMSQ(mol_name)
 Get the partion value data for a specified molecule from CDMS database\
@@ -33,5 +33,5 @@ Get the spectroscopic data for a specific molecule from CDMS database\
 &emsp; * *min_freq* (float)[GHz]: the minimum rest frequency wanted\
 &emsp; * *max_freq* (float)[GHz]: the maximum rest frequency wanted\
 &emsp; **Returns:**\
-&emsp; * *spec_data* (astropy data table): table will consist columns for the rest frequency (MHz), energy of the upper energy state (K), degeneracy of\
-&emsp; the upper state, and the einstein A coefficient (1/s)
+&emsp; * *spec_data* (astropy data table): table will consist columns for the rest frequency (MHz), energy of the upper energy state\
+&emsp; (K), degeneracy of the upper state, and the einstein A coefficient (1/s)
