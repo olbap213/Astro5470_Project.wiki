@@ -1,6 +1,6 @@
-## read_lines.py
+# read_lines.py
 
-### read_JPLQ(mol_name)
+## read_JPLQ(mol_name)
 Get the partion value data for a specified molecule from JPL database\
 &emsp; **Parameters:**\
 &emsp; * *mol_name* (str): name of the molecule as it is listed in JPL\
@@ -8,7 +8,7 @@ Get the partion value data for a specified molecule from JPL database\
 &emsp; * *temp* (np.array)[K]: temperature values for the associated partition function value\
 &emsp; * *log_Q* (np.array): Log base 10 of partition function values
 
-### read_JPL(mol_name, min_freq, max_freq)
+## read_JPL(mol_name, min_freq, max_freq)
 Get the spectroscopic data for a specific molecule from JPL database\
 &emsp; **Parameters:**\
 &emsp; * *mol_name* (str): name of the molecule as it is listed in JPL\
@@ -18,7 +18,7 @@ Get the spectroscopic data for a specific molecule from JPL database\
 &emsp; * *spec_data* (astropy data table): table will consist columns for the rest frequency (MHz), energy of the upper energy state\
 &emsp; (K), degeneracy of the upper state, and the einstein A coefficient (1/s)
 
-### read_CDMSQ(mol_name)
+## read_CDMSQ(mol_name)
 Get the partion value data for a specified molecule from CDMS database\
 &emsp; **Parameters:**\
 &emsp; * *mol_name* (str): name of the molecule as it is listed in CDMS\
@@ -26,7 +26,7 @@ Get the partion value data for a specified molecule from CDMS database\
 &emsp; * *temp* (np.array)[K]: temperature values for the associated partition function value\
 &emsp; * *log_Q* (np.array): Log base 10 of partition function values
 
-### read_CDMS(mol_name, min_freq, max_freq)
+## read_CDMS(mol_name, min_freq, max_freq)
 Get the spectroscopic data for a specific molecule from CDMS database\
 &emsp; **Parameters:**\
 &emsp; * *mol_name* (str): name of the molecule as it is listed in CDMS\
