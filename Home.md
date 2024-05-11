@@ -1,5 +1,7 @@
 Welcome to the Astro5470_Project wiki!
 
+For this project I created a piece of code that can compute the radiative transfer model of molecular emission assuming LTE. This replicates the functionality of a commonly used software in astrochemistry, Weeds, which I will be comparing my code to. 
+
 The project is comprised of three files: rad_trans.py, read_lines.py, and miscell.py
 
 * rad_trans.py contains functions that are used to compute the equations for the radiative transfer model
