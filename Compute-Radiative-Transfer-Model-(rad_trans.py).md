@@ -33,7 +33,7 @@ Returns the gaussian line profile\
 &emsp; * *FWHM* (float)[m/s]: Full Width at Half Maximum of the transition\
 &emsp; * *vlsr* (float) [m/s]: velocity of the source relative to the local standard of rest\
 &emsp; **Returns:**\
-&emsp; * *line_profile* (float)[Hz]: difference between the rest frequency and velocity-shifted (observed) frequency
+&emsp; * *line_profile* (np.array;float): y-values of the gaussian profile in an array 
 
 ## `opt_depth(freq, Ntot, T, T_list, log_Q, rest_freq, FWHM, vlsr, Aij, gu, Eup)`
 Compute the Optical Depth\
