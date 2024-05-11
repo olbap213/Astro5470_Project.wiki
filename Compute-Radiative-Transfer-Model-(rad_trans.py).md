@@ -65,7 +65,7 @@ Compute the Beam Dilution Factor\
 Compute the Beam Dilution Factor\
 &emsp; **Parameters:**\
 &emsp; * *freq* (np.array; float) [Hz]: a range of frequency that will serve as the x axis to the line profile\
-&emsp; * *Ntot* (float) [m^-2]: temperature where the partition function is going to be computed\
+&emsp; * *Ntot* (float) [m^-2]: total column density of the molecule along the line of sight\
 &emsp; * *T* (float) [K]: excitation temperature of the molecule\
 &emsp; * *FWHM* (float)[m/s]: Full Width at Half Maximum of the transition\
 &emsp; * *vlsr* (float) [m/s]: velocity of the source relative to the local standard of rest\
@@ -79,7 +79,7 @@ Compute the radiative transfer model for all lines belonging to a molecule\
 &emsp; * *dbname* (str): name of the database. Options are 'CDMS' or 'JPL'\
 &emsp; * *molname* (str): name of the molecule as it appears in the selected database\
 &emsp; * *freq* (np.array; float) [MHz]: a range of frequency that will serve as the x axis to the model\
-&emsp; * *Ntot* (float) [cm^-2]: temperature where the partition function is going to be computed\
+&emsp; * *Ntot* (float) [cm^-2]: total column density of the molecule along the line of sight\
 &emsp; * *T* (float) [K]: excitation temperature of the molecule\
 &emsp; * *FWHM* (float)[km/s]: Full Width at Half Maximum of the transition\
 &emsp; * *vlsr* (float) [km/s]: velocity of the source relative to the local standard of rest\
