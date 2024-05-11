@@ -11,7 +11,7 @@ Get the partion value data for a specified molecule from JPL database\
 ## `read_JPL(mol_name, min_freq, max_freq)`
 Get the spectroscopic data for a specific molecule from JPL database\
 &emsp; **Parameters:**\
-&emsp; * *mol_name* (str): name of the molecule as it is listed in JPL, including the tag\
+&emsp; * *mol_name* (str): name of the molecule as it is listed in JPL, excluding the tag\
 &emsp; * *min_freq* (float)[GHz]: the minimum rest frequency wanted\
 &emsp; * *max_freq* (float)[GHz]: the maximum rest frequency wanted\
 &emsp; **Returns:**\
@@ -29,7 +29,7 @@ Get the partion value data for a specified molecule from CDMS database\
 ## `read_CDMS(mol_name, min_freq, max_freq)`
 Get the spectroscopic data for a specific molecule from CDMS database\
 &emsp; **Parameters:**\
-&emsp; * *mol_name* (str): name of the molecule as it is listed in CDMS, including the tag\
+&emsp; * *mol_name* (str): name of the molecule as it is listed in CDMS, excluding the name. Only the tag\
 &emsp; * *min_freq* (float)[GHz]: the minimum rest frequency wanted\
 &emsp; * *max_freq* (float)[GHz]: the maximum rest frequency wanted\
 &emsp; **Returns:**\
