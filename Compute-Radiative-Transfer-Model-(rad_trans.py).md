@@ -39,7 +39,7 @@ Returns the gaussian line profile\
 Compute the Optical Depth\
 &emsp; **Parameters:**\
 &emsp; * *freq* (np.array; float) [m/s]: a range of frequency that will serve as the x axis to the line profile\
-&emsp; * *Ntot* (float) [m^-2]: temperature where the partition function is going to be computed\
+&emsp; * *Ntot* (float) [m^-2]: total column density of the molecule along the line of sight\
 &emsp; * *T* (float) [K]: temperature where the partition function is going to be computed\
 &emsp; * *T_list* (np.array; floats) [K]: array of temperature data\
 &emsp; * *log_Q* (np.array; floats): array of partition function values in log base 10\
