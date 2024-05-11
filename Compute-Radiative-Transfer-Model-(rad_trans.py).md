@@ -64,7 +64,7 @@ Compute the Beam Dilution Factor\
 ## `brightness_temp(freq, Ntot, T, FWHM, vlsr, param)`
 Compute the Beam Dilution Factor\
 &emsp; **Parameters:**\
-&emsp; * *freq* (np.array; float) [m/s]: a range of frequency that will serve as the x axis to the line profile\
+&emsp; * *freq* (np.array; float) [Hz]: a range of frequency that will serve as the x axis to the line profile\
 &emsp; * *Ntot* (float) [m^-2]: temperature where the partition function is going to be computed\
 &emsp; * *T* (float) [K]: excitation temperature of the molecule\
 &emsp; * *FWHM* (float)[m/s]: Full Width at Half Maximum of the transition\
@@ -72,3 +72,17 @@ Compute the Beam Dilution Factor\
 &emsp; * *param* (list): list containing the many number of parameters belonging to a single transition. The list must have these value in this order: T_list, log_Q, rest_freq, Aij, gu, Eup, back_T, source_size, bmax, bmin. For details on these paramters, refer to `opt_depth()`\
 &emsp; **Returns:**\
 &emsp; * *bdf* (float): beam dilution factor 
+
+## `rad_trans(dbname, molname, freq, Ntot, T, FWHM, vlsr, size=1)`
+Compute the radiative transfer model for all lines belonging to a molecule\
+&emsp; **Parameters:**\
+&emsp; * *dbname* (str): name of the database. Options are 'CDMS' or 'JPL'\
+&emsp; * *molname* (str): name of the molecule as it appears in the selected database\
+&emsp; * *freq* (np.array; float) [MHz]: a range of frequency that will serve as the x axis to the model\
+&emsp; * *Ntot* (float) [cm^-2]: temperature where the partition function is going to be computed\
+&emsp; * *T* (float) [K]: excitation temperature of the molecule\
+&emsp; * *FWHM* (float)[km/s]: Full Width at Half Maximum of the transition\
+&emsp; * *vlsr* (float) [km/s]: velocity of the source relative to the local standard of rest\
+&emsp; * *size* (float) [arcsec][optional]: the radius of the size of the source's emission. Default is 1 arcsec\
+&emsp; **Returns:**\
+&emsp; * *rad_trans* (np.array; float)[K]: an array of the synthetic spectra computed from the radiative transfer model
