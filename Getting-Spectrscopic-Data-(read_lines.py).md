@@ -3,7 +3,7 @@
 ## `read_JPLQ(mol_name)`
 Get the partion value data for a specified molecule from JPL database\
 &emsp; **Parameters:**\
-&emsp; * *mol_name* (str): name of the molecule as it is listed in JPL\
+&emsp; * *mol_name* (str): name of the molecule as it is listed in JPL, including the tag\
 &emsp; **Returns:**\
 &emsp; * *temp* (np.array)[K]: temperature values for the associated partition function value\
 &emsp; * *log_Q* (np.array): Log base 10 of partition function values
@@ -11,7 +11,7 @@ Get the partion value data for a specified molecule from JPL database\
 ## `read_JPL(mol_name, min_freq, max_freq)`
 Get the spectroscopic data for a specific molecule from JPL database\
 &emsp; **Parameters:**\
-&emsp; * *mol_name* (str): name of the molecule as it is listed in JPL\
+&emsp; * *mol_name* (str): name of the molecule as it is listed in JPL, including the tag\
 &emsp; * *min_freq* (float)[GHz]: the minimum rest frequency wanted\
 &emsp; * *max_freq* (float)[GHz]: the maximum rest frequency wanted\
 &emsp; **Returns:**\
